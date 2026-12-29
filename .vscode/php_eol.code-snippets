@@ -24,5 +24,10 @@
     "prefix": "ep",
     "body": ["echo ${1:\\$ans} . PHP_EOL;"],
     "description": "Echo variable with PHP_EOL"
-  }
+  },
+	"fgets(STDIN)": {
+		"prefix": "stdin",
+		"body": ["\\$s = trim(fgets(STDIN));"],
+		"description": ""
+	}
 }
